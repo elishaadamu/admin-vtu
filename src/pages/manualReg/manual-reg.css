@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Times+New+Roman:wght@400;500;600;700&display=swap');
+
+.font-manual-reg {
+  font-family: 'Times New Roman', Times, serif;
+}
+
+/* A4 page settings */
+@page {
+  size: A4;
+  margin: 20mm;
+}
+
+/* Print-specific styles */
+@media print {
+  body {
+    margin: 0;
+    padding: 0;
+  }
+
+  .page-break {
+    page-break-before: always;
+    margin-top: 0mm; /* Add top margin for page 2 */
+    padding-top: 0mm; /* Additional padding for content */
+  }
+
+    .no-break {
+    page-break-inside: auto;
+  }
+  .page-2 {
+    margin-top: 0mm;
+  }
+}
+
+/* A4 container styles */
+.a4-container {
+  width: 210mm;
+  min-height: 297mm;
+  padding: 20mm;
+  margin: 0 auto;
+  background: white;
+  box-sizing: border-box;
+}
+
+/* Prevent content from breaking across pages */
+.keep-together {
+  break-inside: avoid;
+}
